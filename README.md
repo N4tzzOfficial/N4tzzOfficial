@@ -6,6 +6,8 @@
 
 ### Founder of N4tzzNetwork · AI Builder · Software Engineer
 
+**Also known as `D4rkVoix`** — dedicated alias for cybersecurity, security research, and related activities.
+
 Building **AI, systems, developer tools & open-source software.**
 
 <br>
@@ -29,7 +31,9 @@ Building **AI, systems, developer tools & open-source software.**
 
 ## `// about`
 
-**N4tzzOfficial** is an independent developer and the **Founder of N4tzzNetwork**.
+**N4tzzOfficial** — also known as **D4rkVoix** — is an independent developer and the **Founder of N4tzzNetwork**.
+
+**D4rkVoix** is the same person and identity as **N4tzzOfficial**; it is a dedicated alias used specifically for **cybersecurity, security research, and related activities**.
 
 I build software across **Artificial Intelligence, backend systems, APIs, automation, developer tools, open source, and infrastructure**.
 
@@ -67,8 +71,8 @@ It brings together **AI projects, software, developer tools, APIs, infrastructur
                        Future Projects
 ```
 
-**Founder:** N4tzzOfficial
-**Focus:** AI · Software · Systems · Open Source
+**Founder:** N4tzzOfficial — also known as **D4rkVoix**
+**Focus:** AI · Software · Systems · Open Source · Cybersecurity
 
 ---
 
@@ -145,7 +149,7 @@ npm install n4lyx
 
 ### Current Interests
 
-`AI` · `LLM` · `AI Models` · `AI Infrastructure` · `Automation` · `Security`
+`AI` · `LLM` · `AI Models` · `AI Infrastructure` · `Automation` · `Cybersecurity` · `Security Research`
 
 ---
 
@@ -195,13 +199,13 @@ npm install n4lyx
 <br>
 
 <a href="https://n4tzzofficial.my.id">Website</a>
- ·  <a href="https://github.com/N4tzzOfficial">GitHub</a>
- ·  <a href="https://www.npmjs.com/~n4tzzofficial_">NPM</a>
- ·  <a href="https://linkedin.com/in/n4tzzofficial">LinkedIn</a>
- ·  <a href="https://t.me/N4tzzOfficial">Telegram</a>
+ ·  <a href="https://github.com/N4tzzOfficial">GitHub</a>
+ ·  <a href="https://www.npmjs.com/~n4tzzofficial_">NPM</a>
+ ·  <a href="https://linkedin.com/in/n4tzzofficial">LinkedIn</a>
+ ·  <a href="https://t.me/N4tzzOfficial">Telegram</a>
 
 <br><br>
 
-<sub>© 2026 N4tzzOfficial · Founder of N4tzzNetwork</sub>
+<sub>© 2026 N4tzzOfficial · Founder of N4tzzNetwork · aka D4rkVoix</sub>
 
 </div>
